@@ -1,0 +1,8 @@
+dist/
+*.user
+*.suo
+*.pdb
+*.obj
+*.cache
+.vs/
+
